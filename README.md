@@ -62,8 +62,8 @@
 </td>
 </tr>
 <tr>
-<td width="300" align="center" valign="middle">
-<img src="https://iili.io/fYtVjf9.png" alt="Alex Lopez, PhD screenshot" width="280">
+<td width="560" align="center" valign="middle">
+<img src="./assets/alex.png" alt="Take One screenshot" width="540">
 </td>
 <td valign="middle">
 <h3>Alex Lopez, PhD</h3>
