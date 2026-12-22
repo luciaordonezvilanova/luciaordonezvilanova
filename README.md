@@ -1,4 +1,4 @@
-<img src="./assets/lu.png" alt="Lucía Ordoñez header" width="100%">
+<img src="./assets/lubanner.png" alt="Lucía Ordoñez header" width="100%">
 
 <p align="center">
   <a href="mailto:luciaorvilanova@gmail.com"><img src="https://img.shields.io/badge/Email-ffdf5b?style=flat-square&logo=gmail&logoColor=18181B" alt="Email"></a>
