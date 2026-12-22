@@ -10,7 +10,7 @@
 <tr>
 <td width="75%" valign="middle">
 <p>Before working in tech I spent 10 years handling administrative and legal procedures, and I studied Political Science and Public Management (UAB). I know what it's like to work with confusing bureaucratic software every day, and that shapes how I build: I talk to the people who use it, learn the rules behind the process and design interfaces that make mistakes harder to make.</p>
-<p>Today I lead frontend and UX/UI at the Innovation Unit of Universitat de Vic - UCC, building internal management tools. I also work part-time as a UX designer at Teclatic.</p>
+<p>Today I lead frontend and UX/UI at the Innovation Unit of Universitat de Vic - UCC, building internal management tools.</p>
 </td>
 <td width="25%" align="center" valign="middle">
 <img src="https://i.ibb.co/NgdZ53ZX/LUCIA-AND-TOTORO.png" alt="Lucía" width="150">
