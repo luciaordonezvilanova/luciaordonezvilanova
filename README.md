@@ -1,4 +1,4 @@
-<img src="https://i.postimg.cc/pVMBL9R6/HEADER-(3).png" alt="Lucía Ordoñez header" width="100%">
+<img src="./assets/lu.png" alt="Lucía Ordoñez header" width="100%">
 
 <p align="center">
   <a href="mailto:luciaorvilanova@gmail.com"><img src="https://img.shields.io/badge/Email-ffdf5b?style=flat-square&logo=gmail&logoColor=18181B" alt="Email"></a>
@@ -15,7 +15,7 @@
 <p>I lead frontend development and UX/UI design at the Innovation Department of the University of Vic (UVic-UCC), where I propose, design, and build custom modules from scratch for our core platform, tailored to real institutional needs.</p>
 <p>Before moving into tech, I spent 10 years handling administrative procedures and operations. That background helps me spot gaps from the inside and take new features end to end:</p>
 <ul>
-<li><b>UX &amp; Product:</b> User research, product discovery, user-centered flows, and functional requirements.</li>
+<li><b>UX & Product:</b> User research, product discovery, user-centered flows, and functional requirements.</li>
 <li><b>UI Design:</b> High-fidelity Figma prototypes built for usability, accessibility, and fewer daily errors.</li>
 <li><b>Development:</b> Responsive web apps built with React, PHP (CodeIgniter), Tailwind CSS, and Bootstrap 5, connected to MySQL and Oracle.</li>
 </ul>
@@ -66,7 +66,7 @@
 </tr>
 <tr>
 <td width="560" align="center" valign="middle">
-<img src="./assets/alex.png" alt="Take One screenshot" width="540">
+<img src="./assets/alex.png" alt="Alex Lopez, PhD screenshot" width="540">
 </td>
 <td valign="middle">
 <h3>Alex Lopez, PhD</h3>
@@ -90,7 +90,7 @@
 
 <p align="center"><sub><b>Also used:</b> Accessibility (WCAG) · PHP (CodeIgniter) · MySQL · Oracle · Qt · Git</sub></p>
 
-<h2>Awards & Recognition</h2>
+## Awards & Recognition
 <ul>
   <li><b>1st place — Marketplace Hackathon 2024</b> (Barcelona Activa & Mobile World Capital)</li>
 </ul>
