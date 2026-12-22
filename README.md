@@ -81,17 +81,6 @@
 <td width="300" align="center" valign="middle">
 <img src="https://i.postimg.cc/ryghsZYC/screencapture-personal-budget-assistant-vercel-app-2024-10-29-11-29-56.png" alt="Personal Budget Assistant screenshot" width="280">
 </td>
-<td valign="middle">
-<h3>Personal Budget Assistant</h3>
-<p>Expense tracker with budget alerts, charts and CSV export, built during the NUWE & CaixaBank hackathon.</p>
-<p>
-  <img src="https://img.shields.io/badge/React-18181B?style=flat-square&logo=react&logoColor=white" alt="React">
-  <img src="https://img.shields.io/badge/Nanostores-18181B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PHBvbHlnb24gcG9pbnRzPSIxMiAyIDIgNyAxMiAxMiAyMiA3IDEyIDIiLz48cG9seWxpbmUgcG9pbnRzPSIyIDE3IDEyIDIyIDIyIDE3Ii8+PHBvbHlsaW5lIHBvaW50cz0iMiAxMiAxMiAxNyAyMiAxMiIvPjwvc3ZnPg==" alt="Nanostores">
-  <img src="https://img.shields.io/badge/Recharts-18181B?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyLjIiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI+PGxpbmUgeDE9IjE4IiB5MT0iMjAiIHgyPSIxOCIgeTI9IjEwIi8+PGxpbmUgeDE9IjEyIiB5MT0iMjAiIHgyPSIxMiIgeTI9IjQiLz48bGluZSB4MT0iNiIgeTE9IjIwIiB4Mj0iNiIgeTI9IjE0Ii8+PC9zdmc+" alt="Recharts">
-  <img src="https://img.shields.io/badge/Material%20UI-18181B?style=flat-square&logo=mui&logoColor=white" alt="Material UI">
-</p>
-<p><a href="https://personal-budget-assistant.vercel.app/login"><b>Demo ↗</b></a> · <a href="https://github.com/Luovtyrell/Personal-Budget-Assistant"><b>Code ↗</b></a></p>
-</td>
 </tr>
 </table>
 
