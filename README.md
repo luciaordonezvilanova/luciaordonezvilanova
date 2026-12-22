@@ -9,8 +9,14 @@
 <table>
 <tr>
 <td width="75%" valign="middle">
-<p>Before working in tech I spent 10 years handling administrative and legal procedures, and I studied Political Science and Public Management (UAB). I know what it's like to work with confusing bureaucratic software every day, and that shapes how I build: I talk to the people who use it, learn the rules behind the process and design interfaces that make mistakes harder to make.</p>
-<p>Today I lead frontend and UX/UI at the Innovation Unit of Universitat de Vic - UCC, building internal management tools.</p>
+<p>I currently lead frontend development and UX/UI design at the Innovation Unit of UVic-UCC, where I turn complex institutional needs into custom management software.</p>
+<p>Before tech I spent 10 years handling administrative procedures, with a background in Political Science and Public Management. That helps me understand the business from the inside and work end to end:</p>
+<ul>
+<li><b>UX / Product:</b> user research, finding friction and defining functional flows.</li>
+<li><b>UI:</b> Figma prototypes of clear interfaces that speed up work and reduce errors.</li>
+<li><b>Development:</b> React and PHP frontends connected to real databases (MySQL, Oracle).</li>
+</ul>
+<p>I focus on internal management apps and process automation, and I'm interested in B2B/SaaS products.</p>
 </td>
 <td width="25%" align="center" valign="middle">
 <img src="https://i.ibb.co/NgdZ53ZX/LUCIA-AND-TOTORO.png" alt="Lucía" width="150">
@@ -29,7 +35,7 @@
 <h3>RibbID</h3>
 <p>A desktop app that records and identifies frog and toad calls in real time. It captures live audio, parses WAV streams and draws the waveform, level meter and FFT spectrogram.</p>
 <p><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=fff" alt="C++"> <img src="https://img.shields.io/badge/Qt%206-41CD52?style=flat-square&logo=qt&logoColor=fff" alt="Qt 6"> <img src="https://img.shields.io/badge/QML-2CDE85?style=flat-square&logo=qt&logoColor=fff" alt="QML"> <img src="https://img.shields.io/badge/Audio%20DSP-FF6F00?style=flat-square" alt="Audio DSP"></p>
-<p><sub>In development · private repo</sub></p>
+<p><sub>In development · private repo — send me an email for access</sub></p>
 </td>
 </tr>
 <tr>
@@ -70,12 +76,14 @@
 ## Tools
  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vue,react,ts,js,tailwind,figma,vite,vitest,qt,git&theme=dark" alt="Vue, React, TypeScript, JavaScript, Tailwind, Figma, Vite, Vitest, Qt, Git">
+  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,figma,vite,vitest&theme=dark" alt="React, TypeScript, Tailwind CSS, Figma, Vite, Vitest">
 </p>
- 
-<p align="center"><sub><b>Also used:</b> PHP · MySQL · Oracle · Sass · Bootstrap · Jest</sub></p>
- 
-## Also
- 
-First place at the Marketplace Hackathon 2024 (Barcelona Activa & Mobile World Capital).
+
+<p align="center"><sub><b>Also used:</b> Accessibility (WCAG) · PHP (CodeIgniter) · MySQL · Oracle · Qt · Git</sub></p>
+
+<h2>Awards & Recognition</h2>
+<ul>
+  <li><b>1st place — Marketplace Hackathon 2024</b> (Barcelona Activa & Mobile World Capital)</li>
+</ul>
+
  
