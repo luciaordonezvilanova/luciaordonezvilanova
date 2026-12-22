@@ -30,8 +30,8 @@
 
 <table>
 <tr>
-<td width="300" align="center" valign="middle">
-<img src="https://github.com/user-attachments/assets/ec5cb7f2-51e8-4177-8cc0-00db35b57cb8" alt="RibbID screenshot" width="280">
+<td width="560" align="center" valign="middle">
+<img src="./assets/ribbid.png" alt="RibbID screenshot" width="540">
 </td>
 <td valign="middle">
 <h3>RibbID</h3>
@@ -46,8 +46,8 @@
 </td>
 </tr>
 <tr>
-<td width="300" align="center" valign="middle">
-<img src="https://i.postimg.cc/JnGS7s8z/Captura-de-pantalla-2025-11-19-a-las-22-32-53.png" alt="Take One screenshot" width="280">
+<td width="560" align="center" valign="middle">
+<img src="./assets/takeone.png" alt="Take One screenshot" width="540">
 </td>
 <td valign="middle">
 <h3>Take One</h3>
