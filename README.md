@@ -31,7 +31,7 @@
 <table>
 <tr>
 <td width="560" align="center" valign="middle">
-<img src="./assets/ribbid.png" alt="RibbID screenshot" width="540">
+<img src="./assets/ribid.png" alt="RibbID screenshot" width="540">
 </td>
 <td valign="middle">
 <h3>RibbID</h3>
