@@ -77,11 +77,6 @@
 <p><a href="https://alex-lopez-phd.vercel.app/"><b>Demo ↗</b></a> · <a href="https://github.com/Luovtyrell/AlexLopezPHD"><b>Code ↗</b></a></p>
 </td>
 </tr>
-<tr>
-<td width="300" align="center" valign="middle">
-<img src="https://i.postimg.cc/ryghsZYC/screencapture-personal-budget-assistant-vercel-app-2024-10-29-11-29-56.png" alt="Personal Budget Assistant screenshot" width="280">
-</td>
-</tr>
 </table>
 
 ## Tools
