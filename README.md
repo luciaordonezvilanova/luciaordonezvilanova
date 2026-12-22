@@ -11,15 +11,17 @@
 <table>
 <tr>
 <td width="75%" valign="middle">
-<p>I currently lead frontend development and UX/UI design at the Innovation Unit of UVic-UCC, where I turn complex institutional needs into custom management software.</p>
-<p>Before tech I spent 10 years handling administrative procedures, with a background in Political Science and Public Management. That helps me understand the business from the inside and work end to end:</p>
+<p>I lead frontend development and UX/UI design at the Innovation Department of the University of Vic (UVic-UCC), where I propose, design, and build custom modules from scratch for our core platform, tailored to real institutional needs.</p>
+<p>Before moving into tech, I spent 10 years handling administrative procedures and operations. That background helps me spot gaps from the inside and take new features end to end:</p>
 <ul>
-<li><b>UX / Product:</b> user research, finding friction and defining functional flows.</li>
-<li><b>UI:</b> Figma prototypes of clear interfaces that speed up work and reduce errors.</li>
-<li><b>Development:</b> React and PHP frontends connected to real databases (MySQL, Oracle).</li>
+<li><b>UX &amp; Product:</b> User research, product discovery, user-centered flows, and functional requirements.</li>
+<li><b>UI Design:</b> High-fidelity Figma prototypes built for usability, accessibility, and fewer daily errors.</li>
+<li><b>Development:</b> Responsive web apps built with React, PHP (CodeIgniter), Tailwind CSS, and Bootstrap 5, connected to MySQL and Oracle.</li>
 </ul>
-<p>I focus on internal management apps and process automation, and I'm interested in B2B/SaaS products.</p>
+<p>I specialize in document management and process automation, bringing a practical, product-first approach to B2B/SaaS tools.</p>
 </td>
+
+
 <td width="25%" align="center" valign="middle">
 <img src="https://i.ibb.co/NgdZ53ZX/LUCIA-AND-TOTORO.png" alt="Lucía" width="150">
 </td>
