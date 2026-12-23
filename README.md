@@ -85,7 +85,7 @@
 ## Tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,tailwind,figma,vite,vitest&theme=dark" alt="React, TypeScript, Tailwind CSS, Figma, Vite, Vitest">
+  <img src="https://skillicons.dev/icons?i=react,tailwind,figma,vite,vitest&theme=dark" alt="React, Tailwind CSS, Figma, Vite, Vitest">
 </p>
 
 <p align="center"><sub><b>Also used:</b> Accessibility (WCAG) · PHP (CodeIgniter) · MySQL · Oracle · Qt · Git</sub></p>
